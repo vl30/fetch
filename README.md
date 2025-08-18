@@ -109,9 +109,11 @@ node backend/server.js
 
 #Setelah selesai, lalu jalankan frontend nya
 npm run dev
-```
+
 Server backend akan berjalan di port :3301
 Dan untuk frontend akan berjalan di port :5173
+```
+
 ---
 
 ## 📁 Struktur Proyek secara singkat
